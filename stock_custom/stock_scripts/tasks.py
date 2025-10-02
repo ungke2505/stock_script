@@ -10,7 +10,7 @@ def generate_total_sku_snapshot():
     """
     snapshot_date = today()
 
-    # ambil data SKU aktif (qty > 0) dari Bin
+   
     query = """
         SELECT
             CASE
