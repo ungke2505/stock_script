@@ -1,0 +1,1 @@
+Total SKU Snapshot Daily
